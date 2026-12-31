@@ -1,6 +1,9 @@
 # Retro Power
 
 Tray indicator for Linux Mint: is the AC adapter connected?
+And a bit of more information on your battery and energy flow. 
+
+![Retro Power Window](./retro-power-window.png)
 
 ## Install
     unzip retro-power.zip
@@ -14,6 +17,8 @@ Tray indicator for Linux Mint: is the AC adapter connected?
 | Amber battery | Adapter not connected; bars show charge |
 | Red battery | Not connected, 20% or less |
 | Red ? | The system does not report adapter state |
+
+![Retro Power Icon Indicators](./retro-power-icons.jpeg)
 
 Hover for details, left-click for the CRT window, right-click to quit.
 Drag the window by its title bar; the square buttons minimise, maximise and close.
